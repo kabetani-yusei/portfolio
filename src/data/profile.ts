@@ -56,7 +56,7 @@ export const achievements: Achievement[] = [
   },
   {
     title:
-      "JPHACKS2025 AwardDay進出、審査員特別賞、PASONAスポンサー賞、サイバーエージェント賞、株式会社ハウテレビジョン賞",
+      "JPHACKS2025 AwardDay進出、審査委員特別賞、PASONAスポンサー賞、サイバーエージェント賞、株式会社ハウテレビジョン賞",
     tags: ["Hackathon"],
   },
   {
