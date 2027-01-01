@@ -122,7 +122,7 @@ export const achievements: Achievement[] = [
 export const experiences: Achievement[] = [
   { title: "東大松尾研 グローバル消費インテリジェンス寄附講座 2023 Winter 修了", tags: ["Data Science"] },
   { title: "東大松尾研 Deep Learning 基礎講座 2025 Spring 修了", tags: ["Data Science"] },
-  { title: "将棋ウォーズ 3段", tags: ["Shogi"] },
+  { title: "将棋ウォーズ 三段", tags: ["Shogi"] },
   { title: "全国高専大会 3位（将棋・3年冬）", tags: ["Shogi"] },
   { title: "令和5年度 中部近畿高専将棋大会 Aリーグ4位", tags: ["Shogi"] },
   { title: "全国高専大会 優勝（ハンドボール・4年夏）", tags: ["Handball"] },
