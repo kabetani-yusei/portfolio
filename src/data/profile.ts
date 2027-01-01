@@ -22,7 +22,7 @@ export const profile = {
   familyNameKana: "かべたに",
   givenNameKana: "ゆうせい",
   englishName: "KABETANI Yusei",
-  role: "名古屋大学大学院 情報学研究科 数理情報学専攻 修士1年",
+  role: "名古屋大学大学院 情報学研究科 数理情報学専攻 博士前期課程1年",
   research: "組合せ最適化",
   intro:
     "組合せ最適化を研究しています。競技プログラミング、機械学習コンペ、ハッカソンに参加しています。",
@@ -33,15 +33,15 @@ export const profile = {
   accounts: [
     { name: "GitHub", url: "https://github.com/kabetani-yusei", handle: "kabetani-yusei" },
   ] satisfies Account[],
-  email: "yuusei0565(at)gmail.com",
+  email: "yuusei0565@gmail.com",
   skills: ["Python", "FastAPI", "TypeScript", "React", "C++", "Ruby"],
   certifications: [
-    { name: "応用情報技術者", date: "2023年12月" },
-    { name: "基本情報技術者", date: "2021年04月" },
-    { name: "E資格（JDLA）", date: "2026年02月" },
-    { name: "G検定（JDLA）", date: "2024年03月" },
-    { name: "TOEIC 805点", date: "2023年04月" },
-    { name: "数学検定準1級", date: "2022年07月" },
+    { name: "応用情報技術者試験 合格", date: "2023年12月" },
+    { name: "基本情報技術者試験 合格", date: "2021年4月" },
+    { name: "JDLA Deep Learning for ENGINEER 2026 #1（E資格）合格", date: "2026年2月" },
+    { name: "JDLA Deep Learning for GENERAL 2024 #2（G検定）合格", date: "2024年3月" },
+    { name: "TOEIC Listening & Reading 公開テスト 805点", date: "2023年4月" },
+    { name: "実用数学技能検定 準1級 合格", date: "2022年7月" },
     { name: "普通自動車第一種運転免許（AT限定）", date: "2023年12月" },
   ],
 };
@@ -49,37 +49,41 @@ export const profile = {
 export const achievements: Achievement[] = [
   { title: "AtCoder Algorithm 水色 / Heuristic 橙色", tags: ["Programming"] },
   { title: "Kaggle Expert", tags: ["Data Science"] },
-  { title: "令和6年度学業成績優秀者", tags: ["Academic"] },
+  { title: "令和6年度 名古屋大学情報学部学業成績優秀者", tags: ["Academic"] },
   {
     title: "公益社団法人日本オペレーションズ・リサーチ学会主催 第1回ORコンペティション優秀賞",
     tags: ["Academic"],
   },
   {
-    title:
-      "JPHACKS2025 AwardDay進出、審査委員特別賞、PASONAスポンサー賞、サイバーエージェント賞、株式会社ハウテレビジョン賞",
-    tags: ["Hackathon"],
-  },
-  {
-    title: "JPHACKS2024 AwardDay進出、三菱重工スポンサー賞、NTTドコモスポンサー賞",
-    tags: ["Hackathon"],
-  },
-  {
-    title: "技育博2025 Vol.5 CARTA HOLDINGS賞 / ウイングアーク１ｓｔ賞",
+    title: "JPHACKS 2026 Hack Day 三菱重工業株式会社 航空機・飛昇体事業部賞",
     tags: ["Hackathon"],
   },
   {
     title:
-      "ALGO ARTIS プログラミングコンテスト2026 長月（AHC072）全体3位 / 2,597人",
+      "JPHACKS 2025 Award Day進出、審査委員特別賞、株式会社パソナ賞、株式会社サイバーエージェント賞、株式会社ハウテレビジョン賞",
+    tags: ["Hackathon"],
+  },
+  {
+    title: "JPHACKS 2024 Award Day進出、三菱重工業株式会社賞、株式会社NTTドコモ賞",
+    tags: ["Hackathon"],
+  },
+  {
+    title: "技育博2025 Vol.5 株式会社CARTA HOLDINGS賞、ウイングアーク１ｓｔ株式会社賞",
+    tags: ["Hackathon"],
+  },
+  {
+    title:
+      "ALGO ARTIS プログラミングコンテスト2026 長月（AtCoder Heuristic Contest 072）全体3位 / 2,597人",
     tags: ["Programming"],
   },
   {
     title:
-      "RECRUIT 日本橋ハーフマラソン 2026夏（AHC069）学生24位 / 全体77位 / 2,739人",
+      "RECRUIT 日本橋ハーフマラソン 2026夏（AtCoder Heuristic Contest 069）学生24位 / 全体77位 / 2,739人",
     tags: ["Programming"],
   },
   {
     title:
-      "RECRUIT 日本橋ハーフマラソン 2025秋（AHC055）学生26位 / 全体82位 / 1,406人",
+      "RECRUIT 日本橋ハーフマラソン 2025秋（AtCoder Heuristic Contest 055）学生26位 / 全体82位 / 1,406人",
     tags: ["Programming"],
   },
   {
@@ -93,7 +97,7 @@ export const achievements: Achievement[] = [
   },
   {
     title:
-      "Kaggle Biohub Cell Tracking During Development 134位 / 3,947チーム（Top 3.4%・銀メダル）",
+      "Kaggle Biohub - Cell Tracking During Development 134位 / 3,947チーム（Top 3.4%・銀メダル）",
     tags: ["Data Science"],
   },
   {
@@ -120,13 +124,14 @@ export const achievements: Achievement[] = [
 ];
 
 export const experiences: Achievement[] = [
-  { title: "東大松尾研 グローバル消費インテリジェンス寄附講座 2023 Winter 修了", tags: ["Data Science"] },
-  { title: "東大松尾研 Deep Learning 基礎講座 2025 Spring 修了", tags: ["Data Science"] },
+  { title: "東京大学グローバル消費インテリジェンス寄付講座（GCI）2023 Winter 修了", tags: ["Data Science"] },
+  { title: "東京大学松尾・岩澤研究室 Deep Learning 基礎講座 2025 Spring 修了", tags: ["Data Science"] },
+  { title: "株式会社松尾研究所 AIクオンツトレード講座 2026 Summer 修了", tags: ["Data Science"] },
   { title: "将棋ウォーズ 三段", tags: ["Shogi"] },
-  { title: "全国高専大会 3位（将棋・3年冬）", tags: ["Shogi"] },
-  { title: "令和5年度 中部近畿高専将棋大会 Aリーグ4位", tags: ["Shogi"] },
-  { title: "全国高専大会 優勝（ハンドボール・4年夏）", tags: ["Handball"] },
-  { title: "全国高専大会 準優勝（ハンドボール・5年夏）", tags: ["Handball"] },
+  { title: "第28回全国高等専門学校将棋大会 団体戦 3位", tags: ["Shogi"] },
+  { title: "令和5年度 中部・近畿地区高専将棋大会 A級4位", tags: ["Shogi"] },
+  { title: "第49回全国高等専門学校ハンドボール選手権大会 優勝", tags: ["Handball"] },
+  { title: "第50回全国高等専門学校ハンドボール選手権大会 準優勝", tags: ["Handball"] },
   { title: "KOSENセキュリティコンテスト2022 12位", tags: ["Security"] },
   { title: "KOSENセキュリティコンテスト2023 9位", tags: ["Security"] },
   {
@@ -141,22 +146,22 @@ export const experiences: Achievement[] = [
   { title: "jackHack2025 優勝", tags: ["Hackathon"] },
   {
     title:
-      "jACK (jack AI competition for Koikoi) 一発部門最優秀賞 / 総当たり部門優秀賞 / スポンサー特別賞",
+      "jACK (jack AI competition for Koikoi) 一発部門最優秀賞、総当たり部門優秀賞、スポンサー特別賞",
     tags: ["Data Science"],
   },
   {
-    title: "コヨーテAI大会 総合優勝、複数回対戦部門優勝、jack賞、c0de賞",
+    title: "コヨーテAI大会 総合優勝、複数回対戦部門優勝、jack賞、C0de賞",
     tags: ["Data Science"],
   },
   {
-    title: "Track AIが書いたコード vs 人間が書いたコード 学生5位",
+    title: "Track主催 AIコンペ2025「人間とAI、どちらが書いたコードか判別せよ！」学生5位",
     tags: ["Data Science"],
   },
-  { title: "技育CAMP 2025 vol.7 努力賞", tags: ["Hackathon"] },
-  { title: "ICFPC2026 11位", tags: ["Programming"] },
-  { title: "Fixstars高速化コンテスト2026 18位", tags: ["Programming"] },
-  { title: "DECC2025 本戦22位", tags: ["Programming"] },
-  { title: "ALGORI2024 戦略賞ノミネート", tags: ["Programming"] },
+  { title: "技育CAMP2025 ハッカソン Vol.7 努力賞", tags: ["Hackathon"] },
+  { title: "ICFP Programming Contest 2026 11位", tags: ["Programming"] },
+  { title: "Fixstars 高速化コンテスト 2026 18位", tags: ["Programming"] },
+  { title: "DISCO Equipment Coding Contest 2025（DECC 2025）本戦22位", tags: ["Programming"] },
+  { title: "2023年度プログラミングコンテスト「ALGORI」 戦略賞ノミネート", tags: ["Programming"] },
 ];
 
 export type TimelineCategory = "education" | "work";
@@ -169,7 +174,7 @@ export const timeline: TimelineItem[] = [
   { period: "2026年4月", detail: "名古屋大学大学院 情報学研究科 数理情報学専攻 入学", category: "education" },
   { period: "2026年3月", detail: "名古屋大学 情報学部 自然情報学科 卒業", category: "education" },
   { period: "2024年4月", detail: "名古屋大学 情報学部 自然情報学科 編入学", category: "education" },
-  { period: "2024年3月", detail: "豊田高専 情報工学科 卒業", category: "education" },
+  { period: "2024年3月", detail: "豊田工業高等専門学校 情報工学科 卒業", category: "education" },
   { period: "2024年2月〜", detail: "株式会社マップフォー Sensing & Perception アルバイト", category: "work" },
-  { period: "2019年4月", detail: "豊田高専 情報工学科 入学", category: "education" },
+  { period: "2019年4月", detail: "豊田工業高等専門学校 情報工学科 入学", category: "education" },
 ];
